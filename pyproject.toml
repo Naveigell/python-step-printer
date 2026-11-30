@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "step-printer"
+version = "0.1.0"
+description = "Reusable colored step logger powered by Rich"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [
+  { name = "Yosua Yerikho", email = "yosua.yerikho123@gmail.com" },
+]
+dependencies = [
+  "rich>=14.3.3",
+]
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0",
+]

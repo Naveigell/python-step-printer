@@ -1,0 +1,20 @@
+# Virtual environments
+.venv/
+venv/
+env/
+.idea
+
+# Python byte-compiled / caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Packaging & build artifacts
+dist/
+build/
+*.egg-info/
+
+# Testing & linter caches
+.pytest_cache/
+.ruff_cache/
+.coverage
